@@ -1,0 +1,5 @@
+{
+  "name": "wyze-bundle-server",
+  "version": "1.0.0",
+  "description": "Express API for Wyze Bundle Builder"
+}
